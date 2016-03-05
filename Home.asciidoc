@@ -1,3 +1,11 @@
+= Welcome to wdijkerman-zabbix
+
 Welcome to the puppet-zabbix wiki!
 
-On these pages you can find some more information which couldn't fit in the readme. 
+On these pages you can find some more information which couldn't fit in the readme. Either because it is to specific or otherwise the readme.md would be really big.
+
+At the moment, you'll find the following information on this wiki:
+
+https://github.com/dj-wasabi/puppet-zabbix/wiki/Multi-node-Zabbix-Server-setup[Multi node Zabbix Server]
+
+https://github.com/dj-wasabi/puppet-zabbix/wiki/Multi-node-Zabbix-Proxy-setup[Multi node Zabbix Proxy]
