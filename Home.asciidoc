@@ -9,3 +9,5 @@ At the moment, you'll find the following information on this wiki:
 https://github.com/dj-wasabi/puppet-zabbix/wiki/Multi-node-Zabbix-Server-setup[Multi node Zabbix Server]
 
 https://github.com/dj-wasabi/puppet-zabbix/wiki/Multi-node-Zabbix-Proxy-setup[Multi node Zabbix Proxy]
+
+Please let mw know if new documentation needs to be added or sent new information and I will put it here.
